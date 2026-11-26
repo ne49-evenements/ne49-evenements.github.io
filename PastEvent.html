@@ -66,8 +66,9 @@
   }
   .event:nth-child(odd) .date,
   .event:nth-child(odd) .lieu { color: var(--kaki); }
-  .date { margin: 0; font-weight: 800; font-size: clamp(1rem, 3.2vw, 1.3rem); line-height: 1.2; }
-  .lieu { margin: 2px 0 0; font-weight: 700; font-size: clamp(.82rem, 2.5vw, .98rem); line-height: 1.25; }
+  .text { display: flex; flex-direction: column; }
+  .lieu { order: 1; margin: 0; font-weight: 800; font-size: clamp(1rem, 3.2vw, 1.3rem); line-height: 1.2; }
+  .date { order: 2; margin: 2px 0 0; font-weight: 700; font-size: clamp(.82rem, 2.5vw, .98rem); line-height: 1.25; }
   .cta {
     display: block;
     padding: 8px 12px;
