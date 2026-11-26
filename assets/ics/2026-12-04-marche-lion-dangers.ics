@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nouvelle Energie 49//Evenements//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-04-marche-lion-dangers@ne49-evenements.github.io
+DTSTAMP:20261126T120000Z
+DTSTART:20261204T084500Z
+DTEND:20261204T114500Z
+SUMMARY:Marché du Lion d'Angers
+LOCATION:Le Lion d'Angers
+DESCRIPTION:Marché du Lion d'Angers à partir de 9h45. Organisation sur WhatsApp.\n\nNouvelle Energie Maine-et-Loire - https://ne49-evenements.github.io/
+END:VEVENT
+END:VCALENDAR
