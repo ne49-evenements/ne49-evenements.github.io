@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nouvelle Energie 49//Evenements//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-11-28-operation-segre@ne49-evenements.github.io
+DTSTAMP:20261126T120000Z
+DTSTART:20261128T084500Z
+DTEND:20261128T120000Z
+SUMMARY:Opération Segré (Marché\, boîtage et collage)
+LOCATION:Segré
+DESCRIPTION:Opération Segré : marché\, boîtage et collage à partir de 9h45.
+  Organisation sur WhatsApp.\n\nNouvelle Energie Maine-et-Loire - https://ne49-evenements.github.io/
+END:VEVENT
+END:VCALENDAR
