@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nouvelle Energie 49//Evenements//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-05-journee-mobilisation@ne49-evenements.github.io
+DTSTAMP:20261202T090000Z
+DTSTART:20261205T123000Z
+DTEND:20261205T153000Z
+SUMMARY:Journée de Mobilisation Nationale - Angers
+LOCATION:Place du Pilori\, Angers
+DESCRIPTION:Opérations boîtage\, collage. Tractage dans le centre-ville d'Angers. RDV 13h30 place du Pilori. Organisation sur WhatsApp (groupe Terrain et logistique).
+
+Nouvelle Energie Maine-et-Loire - https://ne49-evenements.github.io/
+END:VEVENT
+END:VCALENDAR
