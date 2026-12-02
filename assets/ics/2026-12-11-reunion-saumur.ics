@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nouvelle Energie 49//Evenements//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-11-reunion-saumur@ne49-evenements.github.io
+DTSTAMP:20261202T090000Z
+DTSTART:20261211T180000Z
+DTEND:20261211T210000Z
+SUMMARY:Réunion à Saumur
+DESCRIPTION:Réunion à Saumur à 19h. Lieu à définir.
+
+Nouvelle Energie Maine-et-Loire - https://ne49-evenements.github.io/
+END:VEVENT
+END:VCALENDAR
