@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nouvelle Energie 49//Evenements//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-20-operation-collage-cholet@ne49-evenements.github.io
+DTSTAMP:20261202T090000Z
+DTSTART:20261220T163000Z
+DTEND:20261220T190000Z
+SUMMARY:Opération collage - Cholet
+LOCATION:Parking Intermarché Marne\, Cholet
+DESCRIPTION:Participation à l'opération collage. RDV à 17h30 parking Intermarché Marne.
+
+Nouvelle Energie Maine-et-Loire - https://ne49-evenements.github.io/
+END:VEVENT
+END:VCALENDAR
