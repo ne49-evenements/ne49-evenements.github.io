@@ -4,12 +4,12 @@ PRODID:-//Nouvelle Energie 49//Evenements//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2026-12-11-reunion-saumur@ne49-evenements.github.io
-DTSTAMP:20261202T090000Z
+DTSTAMP:20261204T170000Z
 DTSTART:20261211T180000Z
 DTEND:20261211T210000Z
-SUMMARY:Réunion à Saumur
-DESCRIPTION:Réunion à Saumur à 19h. Lieu à définir.
-
-Nouvelle Energie Maine-et-Loire - https://ne49-evenements.github.io/
+SUMMARY:Afterwork Nouvelle Energie 49 - Saumur
+LOCATION:La Bourse des Gourmets\, 1 Pl. de la Bilange\, 49400 Saumur
+DESCRIPTION:Afterwork avec Pascaline Hurel et Veronique Pereira. Nouvelle E
+ nergie Maine-et-Loire - https://ne49-evenements.github.io/
 END:VEVENT
 END:VCALENDAR
