@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nouvelle Energie 49//Evenements//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-06-lisnarun-angers@ne49-evenements.github.io
+DTSTAMP:20261204T120000Z
+DTSTART:20261206T090000Z
+DTEND:20261206T103000Z
+SUMMARY:Lisna'Run - Angers
+LOCATION:Place La Rochefoucauld-Liancourt\, côté pont des Arts-et-Métiers\, 49100 Angers
+DESCRIPTION:Départ à 10h - Distance : 6 km. RDV place La Rochefoucauld
+ -Liancourt (côté pont des Arts-et-Métiers).\n\nNouvelle Energie Maine
+ -et-Loire - https://ne49-evenements.github.io/
+END:VEVENT
+END:VCALENDAR
