@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nouvelle Energie 49//Evenements//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-13-diffusion-meeting-lyon-mamie-fada@ne49-evenements.github.io
+DTSTAMP:20261213T100000Z
+DTSTART:20261213T134500Z
+DTEND:20261213T163000Z
+SUMMARY:Diffusion du meeting de campagne de Lyon - Restaurant Mamie Fada
+LOCATION:Restaurant Mamie Fada\, Angers
+DESCRIPTION:Nouvelle Energie Maine-et-Loire - Inscription : https://adherent.unenouvelleenergie.fr/inscription/qvc24x89
+END:VEVENT
+END:VCALENDAR
