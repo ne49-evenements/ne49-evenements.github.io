@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nouvelle Energie 49//Evenements//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-19-galette-fox-bowling@ne49-evenements.github.io
+DTSTAMP:20261217T120000Z
+DTSTART:20270119T173000Z
+DTEND:20270119T193000Z
+SUMMARY:Galette de Nouvelle Energie
+LOCATION:Fox Bowling\, 3 Rue Clément Ader\, 49130 Sainte-Gemmes-sur-Loi
+ re
+DESCRIPTION:Nouvelle Energie Maine-et-Loire - Details a venir - https://ne
+ 49-evenements.github.io/
+END:VEVENT
+END:VCALENDAR
