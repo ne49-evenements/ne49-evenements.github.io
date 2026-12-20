@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nouvelle Energie 49//Evenements//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-21-apero-noel-jeunes@ne49-evenements.github.io
+DTSTAMP:20261220T190000Z
+DTSTART:20261221T173000Z
+DTEND:20261221T203000Z
+SUMMARY:Apero de Noel Jeunes
+LOCATION:Pub du Ralliement\, Place du Ralliement\, 49100 Angers
+DESCRIPTION:Nouvelle Energie Maine-et-Loire - https://ne49-evenements.git
+ hub.io/
+END:VEVENT
+END:VCALENDAR
